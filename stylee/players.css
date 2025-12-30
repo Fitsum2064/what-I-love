@@ -1,0 +1,273 @@
+@media (min-width: 320px) and (max-width: 767px) {
+  /* Phone styles */
+  body {
+    max-width: 100%;
+    height: auto;
+  }
+  .heading {
+    max-width: 100%;
+    background-color: red;
+    background: linear-gradient(to left, red, white);
+    text-transform: uppercase;
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+  }
+  .all-nav {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  li {
+    display: inline;
+  }
+  .link {
+    margin-left: 20px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+  }
+  .link:hover {
+    background-color: white;
+    color: black;
+  }
+  /* .all-nav {
+    display: flex;
+    background-image: url(OIP\\(7\).jpeg);
+    max-width: 100%;
+    height: 150px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-bottom: 20px;
+  } */
+  .goal-keepers {
+    display: flex;
+    font-size: xx-small;
+  }
+  .goal-keepers img {
+    display: flex;
+    width: 100px;
+    height: 100px;
+  }
+  .players {
+    margin-left: 4px;
+  }
+  .players:hover {
+    transform: scale(1.305);
+    transition: transform 0.3s ease;
+  }
+  img {
+    border-radius: 25px;
+  }
+  .goal-defenders {
+    display: flex;
+    font-size: xx-small;
+  }
+  .goal-defenders img {
+    display: flex;
+    width: 100px;
+    height: 100px;
+  }
+  .mid {
+    display: flex;
+    font-size: xx-small;
+  }
+  .mid img {
+    display: flex;
+    width: 100px;
+    height: 100px;
+  }
+  .forward {
+    display: flex;
+    font-size: xx-small;
+  }
+  .forward img {
+    display: flex;
+    width: 100px;
+    height: 100px;
+  }
+  footer {
+    background-color: red;
+    color: white;
+    margin-top: 25px;
+  }
+}
+
+
+
+
+@media (min-width: 768px) {
+  /* Tablet */
+body {
+  max-width: 100%;
+  height: auto;
+}
+.heading {
+  max-width: 100%;
+  background-color: red;
+  background: linear-gradient(to left, red, white);
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0px;
+  padding: 0px;
+}
+.all-nav {
+  display: flex;
+  flex-wrap: wrap;
+}
+li {
+  display: inline;
+}
+.link {
+  margin-left: 20px;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+}
+.link:hover {
+  background-color: white;
+  color: black;
+}
+/* .all-nav {
+  display: flex;
+  background-image: url(OIP\\(7\).jpeg);
+  max-width: 100%;
+  height: 250px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-bottom: 20px;
+} */
+.goal-keepers {
+  display: flex;
+  font-size: xx-small;
+}
+.goal-keepers img {
+  display: flex;
+  width: 210px;
+  height: 290px;
+}
+.players {
+  margin-left: 4px;
+}
+.players:hover {
+  transform: scale(1.305);
+  transition: transform 0.3s ease;
+}
+img {
+  border-radius: 25px;
+}
+.goal-defenders {
+  display: flex;
+  font-size: xx-small;
+}
+.goal-defenders img {
+  display: flex;
+  width: 210px;
+  height: 290px;
+}
+.mid {
+  display: flex;
+  font-size: xx-small;
+}
+.mid img {
+  display: flex;
+  width: 210px;
+  height: 290px;
+}
+.forward {
+  display: flex;
+  font-size: xx-small;
+}
+.forward img {
+  display: flex;
+  width: 210px;
+  height: 290px;
+}
+footer {
+  background-color: red;
+  color: white;
+  margin-top: 25px;
+}
+}
+/*  */
+@media (min-width: 1024px) {
+  /* Laptop & desktop styles here */
+  body {
+    background: linear-gradient(to left, black, white);
+  }
+  .heading {
+    background-color: red;
+    background: linear-gradient(to left, red, white);
+    text-transform: uppercase;
+    text-align: center;
+  }
+  .all-nav {
+    display: flex;
+    background: linear-gradient(to right, red, white);
+  }
+  .link {
+    text-decoration: none;
+    color: white;
+    margin-left: 30px;
+  }
+  .link:hover {
+    background-color: white;
+    color: black;
+  }
+  li {
+    display: inline;
+    margin-left: 30px;
+  }
+
+  .goal-keepers {
+    display: flex;
+    margin-left: 30px;
+    color: gray;
+  }
+  .goal-keepers img {
+  display: flex;
+  width: 400px;
+  height: 400px;
+}
+  .players {
+    margin-left: 20px;
+  }
+  .players:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+  }
+  img {
+    border-radius: 25px;
+  }
+  .goal-defenders {
+    display: flex;
+    margin-left: 30px;
+    color: gray;
+  }
+  .goal-defenders img {
+  display: flex;
+  width: 400px;
+  height: 400px;
+}
+  .mid {
+    display: flex;
+    margin-left: 30px;
+    color: gray;
+  }
+  .mid img {
+  display: flex;
+  width: 400px;
+  height: 400px;
+}
+  .forward {
+    display: flex;
+    margin-left: 30px;
+    color: gray;
+  }
+  .forward img {
+  display: flex;
+  width: 400px;
+  height: 400px;
+}
+  footer {
+    background-color: red;
+    color: white;
+  }
+}
